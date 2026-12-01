@@ -506,6 +506,18 @@
   padding: 5px 8px;
   border-radius: 12px;
 }
+/* ===== Base fixes ===== */
+.project-details-page {
+  box-sizing: border-box;
+}
+
+.project-breadcrumb {
+  flex-wrap: wrap;
+}
+
+.project-header-content {
+  flex-wrap: wrap;
+}
 @media (max-width: 600px) {
   .product-details-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -523,5 +535,378 @@
 
   .due-date-card {
     min-width: auto;
+  }
+}
+/* =========================
+   Project Details Responsive (FIXED)
+========================= */
+
+/* ===== Tablet (≤1024px) ===== */
+@media (max-width: 1024px) {
+  .project-details-page {
+    padding: 20px 4%;
+  }
+
+  .project-title h1 {
+    font-size: 24px;
+  }
+
+  .due-date-card {
+    min-width: 260px;
+  }
+
+  .project-tabs {
+    gap: 20px;
+  }
+}
+
+/* ===== Tablet صغير / موبايل كبير (≤768px) ===== */
+@media (max-width: 768px) {
+  .project-details-page {
+    padding: 18px 16px;
+  }
+
+  .project-page-header {
+    margin-bottom: 20px;
+  }
+
+  /* Header يبقى عمودي */
+  .project-header-content {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  .project-title {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .project-title h1 {
+    font-size: 22px;
+  }
+
+  .due-date-card {
+    min-width: 0;
+    width: 100%;
+  }
+
+  /* Tabs بسكرول أفقي لو زادت */
+  .project-tabs {
+    gap: 18px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    margin-bottom: 20px;
+  }
+
+  .project-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .project-tabs button {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  /* Grid يبقى عمود واحد */
+  .project-content-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  /* Cards padding أقل */
+  .details-card {
+    padding: 16px;
+    border-radius: 12px;
+  }
+
+  .description-card {
+    padding: 18px;
+  }
+
+  /* Product details: عمودين */
+  .product-details-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px 16px;
+  }
+
+  /* Task stats: عمودين بدل 4 */
+  .task-statistics {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px 12px;
+  }
+
+  /* Progress gauge يصغر شوية */
+  .progress-gauge {
+    width: 160px;
+    height: 80px;
+  }
+
+  .gauge-needle {
+    width: 58px;
+  }
+}
+
+/* ===== Mobile (≤600px) ===== */
+@media (max-width: 600px) {
+  .project-details-page {
+    padding: 16px 12px;
+  }
+
+  .project-breadcrumb {
+    font-size: 12px;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+
+  .project-title h1 {
+    font-size: 20px;
+  }
+
+  .completion-badge {
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+
+  .due-date-card {
+    padding: 12px;
+    border-radius: 12px;
+  }
+
+  .due-date-top,
+  .due-date-bottom {
+    font-size: 11px;
+  }
+
+  .project-tabs {
+    gap: 14px;
+  }
+
+  .project-tabs button {
+    font-size: 14px;
+    padding: 10px 4px;
+  }
+
+  /* Cards */
+  .details-card {
+    padding: 14px;
+  }
+
+  .details-card h3,
+  .card-title h3 {
+    font-size: 15px;
+  }
+
+  .description-card {
+    padding: 14px;
+  }
+
+  .description-card p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  /* Product details: عمود واحد */
+  .product-details-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .product-detail-item span {
+    font-size: 12px;
+  }
+
+  .product-detail-item strong {
+    font-size: 13px;
+  }
+
+  /* Progress */
+  .progress-overview {
+    padding: 30px 0 25px;
+  }
+
+  .progress-gauge {
+    width: 140px;
+    height: 70px;
+    margin-bottom: 50px;
+  }
+
+  .gauge-needle {
+    width: 50px;
+    height: 4px;
+  }
+
+  .progress-circle {
+    width: 120px;
+    height: 120px;
+  }
+
+  .progress-circle-inner {
+    width: 95px;
+    height: 95px;
+  }
+
+  .progress-circle-inner strong {
+    font-size: 22px;
+  }
+
+  /* Task stats: عمودين بمسافات أقل */
+  .task-statistics {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 10px;
+    padding-top: 16px;
+  }
+
+  .task-stat-item strong {
+    font-size: 13px;
+  }
+
+  .task-stat-item span {
+    font-size: 10.5px;
+  }
+
+  /* Team */
+  .team-members h3 {
+    font-size: 15px;
+    margin-bottom: 16px;
+  }
+
+  .team-person {
+    gap: 10px;
+  }
+
+  .team-person-info {
+    gap: 10px;
+    min-width: 0;
+  }
+
+  .team-person-info img,
+  .member-avatar-placeholder {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+  }
+
+  .team-person-info h5 {
+    font-size: 12.5px;
+  }
+
+  .team-person-info span {
+    font-size: 10.5px;
+  }
+
+  .team-leader {
+    font-size: 9px;
+    padding: 4px 6px;
+    flex-shrink: 0;
+  }
+}
+
+/* ===== Small Mobile (≤380px) ===== */
+@media (max-width: 380px) {
+  .project-details-page {
+    padding: 12px 10px;
+  }
+
+  .project-title h1 {
+    font-size: 18px;
+  }
+
+  .project-tabs {
+    gap: 12px;
+  }
+
+  .project-tabs button {
+    font-size: 13px;
+  }
+
+.project-tabs {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  border-bottom: 1px solid #e9ebef;
+  margin-bottom: 28px;
+}
+
+.project-tabs a {
+  display: inline-block;
+  text-decoration: none;
+  background: none;
+  border: none;
+  padding: 12px 6px;
+  color: #777f8c;
+  font-size: 15px;
+  font-weight: 400;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.project-tabs a.active {
+  color: #0866ff;
+  border-bottom: 2px solid #0866ff;
+  font-weight: 600;
+}
+
+/* Responsive Tabs */
+@media (max-width: 1024px) {
+  .project-tabs {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .project-tabs {
+    gap: 18px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    margin-bottom: 20px;
+  }
+
+  .project-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .project-tabs a {
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .project-tabs {
+    gap: 14px;
+  }
+
+  .project-tabs a {
+    font-size: 14px;
+    padding: 10px 4px;
+  }
+}
+
+@media (max-width: 380px) {
+  .project-tabs {
+    gap: 12px;
+  }
+
+  .project-tabs a {
+    font-size: 13px;
+  }
+}
+
+  /* Task stats: عمود واحد على الشاشات الصغيرة جداً */
+  .task-statistics {
+    grid-template-columns: 1fr;
+  }
+
+  .progress-gauge {
+    width: 120px;
+    height: 60px;
+    margin-bottom: 42px;
+  }
+
+  .gauge-needle {
+    width: 42px;
   }
 }

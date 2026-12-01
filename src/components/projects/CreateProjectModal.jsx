@@ -177,7 +177,7 @@ try {
     Cancel
   </button>
 
-  <button type="submit">
+  <button type="submit" className="submit-button">
     Create Project
   </button>
 </div>

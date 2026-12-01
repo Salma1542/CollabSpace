@@ -34,3 +34,17 @@ export const getProjectTeams = (projectId) => {
 export const getProjectTasks = (projectId) => {
   return api.get(`/projects/${projectId}/tasks/kanban`);
 };
+export const updateTaskStatus = (taskId, status) => {
+  return api.patch(`/tasks/${taskId}/status`, { status });
+};
+export const createTask = (data) => {
+  return api.post("/tasks", data);
+};
+export const getProjectFiles = (projectId) => {
+  return api.get(`/files?project_id=${projectId}&per_page=15`);
+};
+export const downloadFile = (fileId) => {
+  return api.get(`/files/${fileId}/download`, {
+    responseType: "blob",
+  });
+};
