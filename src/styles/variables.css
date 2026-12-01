@@ -1,0 +1,44 @@
+
+:root {
+  /* Brand Colors */
+  --primary-color: #6c63ff;
+  --primary-hover: #574fe0;
+
+  /* Background Colors */
+  --background-color: #F6F8FA;
+  --surface-color: #ffffff;
+  --surface-secondary: #f8f9fc;
+
+  /* Text Colors */
+  --text-primary: #222222;
+  --text-secondary: #888888;
+  --text-muted: #a0a0a0;
+
+  /* Border Colors */
+  --border-color: #dddddd;
+
+  /* Status Colors */
+  --success-color: #22c55e;
+  --error-color: #ef4444;
+  --warning-color: #f59e0b;
+  --info-color: #3b82f6;
+
+  /* Typography */
+  --font-family: Arial, sans-serif;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
